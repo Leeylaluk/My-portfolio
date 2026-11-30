@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23561C24'/%3E%3Ctext x='50' y='68' font-size='55' fill='%23E8D8C4' text-anchor='middle' font-family='Georgia,serif'%3EY%3C/text%3E%3C/svg%3E">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+
+</head>
+<body>
+
+<!-- ============================== NAV ============================== -->
+<header id="siteHeader">
+  <a href="#home" class="logo">Butnamfet<span></span></a>
+  <nav>
+    <ul id="navList">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#certificates" class="nav-link">Certificates</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+</header>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="home">
+  <div class="hero-shapes" aria-hidden="true">
+    <svg class="shape-ring" viewBox="0 0 200 200" fill="none"><circle cx="100" cy="100" r="98" stroke="#561C24" stroke-opacity="0.18" stroke-width="1"/><circle cx="100" cy="100" r="72" stroke="#561C24" stroke-opacity="0.28" stroke-width="1"/></svg>
+    <svg class="shape-frame" viewBox="0 0 100 100" fill="none"><rect x="4" y="4" width="92" height="92" stroke="#6D2932" stroke-width="1"/></svg>
+    <span class="shape-dot"></span>
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-copy" data-aos="fade-up">
+      <div class="hero-kicker">Portfolio </div>
+      <h1>Crafting digital<br><em>experiences</em>, quietly<br>and precisely.</h1>
+      <div class="role">Butnamphet Suchawadi<span class="sep">/</span> IT Student <span class="sep">/</span> Web Developer <span class="sep">/</span></div>
+      <p class="tagline">I build interfaces that feel considered — where code and craft meet. Currently exploring the space between engineering and design.</p>
+      <div class="hero-ctas">
+        <a href="#portfolio" class="btn btn-solid">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#" class="btn">Download CV <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-plate" data-aos="fade-up" data-aos-delay="150">
+      <!-- <div class="plate-photo">Portrait<br>Placeholder</div> -->
+      <img class="plate-photo" src="images/home.png" alt="">
+      <div class="plate-caption">
+        <div class="cap-title">Butnamphet Suchawadi</div>
+        <div class="cap-sub">Thai / English / Russian</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ============================== ABOUT ============================== -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-photo-wrap" data-aos="fade-right">
+      <div class="about-photo">
+      <img src="images/19B09136-126F-47CA-B280-3488E47AA85A_1_105_c.jpeg" alt=""></div>
+      <div class="about-photo-tag">"Turning ideas into interfaces, one commit at a time."</div>
+    </div>
+
+    <div class="about-bio" data-aos="fade-left">
+      <div class="eyebrow">About Me</div>
+      <h2 style="margin-bottom:26px;">Hello — I'm Laila</h2>
+      <p>I'm an IT student passionate about web development, UI/UX design, and building meaningful digital products. I love learning new technologies and turning ideas into reality.</p>
+      <p>I'm an IT student who loves crafting beautiful and functional digital experiences. I'm constantly exploring new technologies and pushing creative boundaries — from clean code to considered layout.</p>
+      <div class="about-loc"><i class="fa-solid fa-location-dot"></i> Based in Moscow, Russia</div>
+
+      <div class="fun-facts">
+        <div class="fun-fact"><i class="fa-solid fa-mug-hot"></i><h4>Fueled by coffee</h4><p>Best code is written after the third cup.</p></div>
+        <div class="fun-fact"><i class="fa-solid fa-camera"></i><h4>Amateur photographer</h4><p>I shoot film on weekends.</p></div>
+        <div class="fun-fact"><i class="fa-solid fa-gamepad"></i><h4>Game design curious</h4><p>Tinkering with Unity in my spare time.</p></div>
+        <div class="fun-fact"><i class="fa-solid fa-book"></i><h4>Always reading</h4><p>Design systems &amp; sci-fi, mostly.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PORTFOLIO ============================== -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow">Selected Work</div>
+      <h2>Featured Portfolio</h2>
+      <p>A small exhibition of things I've built</p>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Project 1 -->
+<div class="gallery-card" data-aos="fade-up">
+  <a href="https://leeylaluk.github.io/Best-Travel-Project/" target="_blank" rel="noopener" class="art-link">
+    <div class="art">
+      <span class="num">01</span>
+      <img class="ph" src="images/pietro-de-grandi-T7K4aEPoGGk-unsplash.jpg" alt="E-Commerce Platform interface" loading="lazy">
+      <div class="view-btn"><span>View Project</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+    </div>
+  </a>
+  <div class="placard"><div class="cat">Classic landing page</div><h3>Best travel project</h3></div>
+</div>
+      <!-- Project 2 -->
+      <div class="gallery-card" data-aos="fade-up" data-aos-delay="100">
+          <a href="https://www.figma.com/design/zzic0vfNMIGxpomEkCF7xo/Untitled?node-id=0-1&t=UY60HcR2sgqnlQLG-1" target="_blank" rel="noopener" class="art-link">
+        <div class="art"><span class="num">02</span><img class="ph" src="images/plants.png" alt="Mobile App UI Design" loading="lazy">
+          <div class="view-btn"><span>View Project</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+        </div>
+        </a>
+        <div class="placard"><div class="cat">UI Design — Figma</div><h3>Design website plants shop</h3></div>
+      </div>
+      <!-- Project 3 -->
+      <div class="gallery-card" data-aos="fade-up" data-aos-delay="200">
+                  <a href="https://leeylaluk.github.io/Orb/" target="_blank" rel="noopener" class="art-link">
+        <div class="art"><span class="num">03</span><img class="ph" src="images/unsplash_1dIh5H5BMvI.png" alt="" loading="lazy">
+          <div class="view-btn"><span>View Project</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+        </div></a>
+        <div class="placard"><div class="cat">html &amp; animation hover</div><h3>Thai horoscope</h3></div>
+      </div>
+      <!-- Project 4 -->
+      <div class="gallery-card" data-aos="fade-up">
+                  <a href="https://leeylaluk.github.io/New-Year-letter/" target="_blank" rel="noopener" class="art-link">
+        <div class="art"><span class="num">04</span><img class="ph" src="images/kate-macate-xmddEHyCisc-unsplash.jpg" alt="" loading="lazy">
+          <div class="view-btn"><span>View Project</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+        </div></a>
+        <div class="placard"><div class="cat">classic animation & minimal design</div><h3>New year letter</h3></div>
+      </div>
+      <!-- Project 5 -->
+      <div class="gallery-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="art"><span class="num">05</span><img class="ph" src="" alt="" loading="lazy">
+          <div class="view-btn"><span>View Project</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+        </div>
+        <div class="placard"><div class="cat">Team Productivity App</div><h3>Task Management Tool</h3></div>
+      </div>
+      <!-- Project 6 -->
+      <!-- <div class="gallery-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="art"><span class="num">06</span><img class="ph" src="" alt="" loading="lazy">
+          <div class="view-btn"><span>View Project</span><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+        </div>
+        <div class="placard"><div class="cat">Certificate Display System</div><h3>Gallery System</h3></div>
+      </div> -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CERTIFICATES ============================== -->
+<section class="section" id="certificates" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow">Credentials</div>
+      <h2>Certificates &amp; Awards</h2>
+      <p>Click any certificate to view it up close.</p>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card" data-aos="zoom-in" data-title="AWS Certified Cloud Practitioner" data-issuer="Amazon Web Services" data-year="2024" data-image="images/certs/aws.png">
+        <div class="cert-thumb"><img src="images/IMG_9333.jpg" alt="AWS Certified Cloud Practitioner" loading="lazy">
+          <!-- <span class="expand"><i class="fa-solid fa-expand"></i></span> -->
+        </div>
+        <div class="cert-info"><h4>CERTIFICATE OF APPRECIATION ROYAL THAI EMBASSY, MOSCOW</h4><div class="issuer">for organising Thai cultural shows at
+the "Thai Festival in Moscow"</div><div class="year">2023</div></div>
+      </div>
+      <div class="cert-card" data-aos="zoom-in" data-aos-delay="100" data-title="Google UX Design Certificate" data-issuer="Google Career Certificates" data-year="2023" data-image="images/certs/google-ux.png">
+        <div class="cert-thumb"><img src="images/Nekommerch-2-1685809-ORF.jpg" alt="Google UX Design Certificate" loading="lazy"><span class="expand"><i class="fa-solid fa-expand"></i></span></div>
+        <div class="cert-info"><h4>«БАЗОВЫЕ И "ПРОДВИНУТЫЕ" АЛГОРИТМЫ ДЛЯ ШКОЛЬНИКОВ»</h4><div class="issuer">ИНТУИТ</div><div class="year">2024</div></div>
+      </div>
+      <div class="cert-card" data-aos="zoom-in" data-aos-delay="200" data-title="React Developer Certificate" data-issuer="Meta / Coursera" data-year="2024" data-image="images/certs/react.png">
+        <div class="cert-thumb"><img src="images/stepikLinux.png" alt="React Developer Certificate" loading="lazy"><span class="expand"><i class="fa-solid fa-expand"></i></span></div>
+        <div class="cert-info"><h4>Основы программирования для Linux</h4><div class="issuer">stepik</div><div class="year">2024</div></div>
+      </div>
+      <div class="cert-card" data-aos="zoom-in" data-aos-delay="300" data-title="University Hackathon Winner" data-issuer="National Student Hackathon" data-year="2023" data-image="images/certs/hackathon.png">
+        <div class="cert-thumb"><img src="images/Screenshot 2026-11-29 at 23.36.15.png" alt="University Hackathon Winner" loading="lazy"><span class="expand"><i class="fa-solid fa-expand"></i></span></div>
+        <div class="cert-info"><h4>Финансовая грамотность</h4><div class="issuer">Олимпиада траектория будущего</div><div class="year">2024</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-box">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-img"><img id="lbImage" src="" alt=""></div>
+    <div class="lightbox-body">
+      <h3 id="lbTitle">Certificate Title</h3>
+      <div class="issuer" id="lbIssuer">Issuer</div>
+      <div class="year" id="lbYear">Year</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== SERVICES ============================== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow">What I Do</div>
+      <h2>Services</h2>
+      <p>Four disciplines I bring together to build considered digital products.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up"><div class="si"><i class="fa-solid fa-code"></i></div><h3>Web Development</h3><p>Building fast, responsive websites and web apps with clean, maintainable code.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100"><div class="si"><i class="fa-solid fa-pen-nib"></i></div><h3>UI/UX Design</h3><p>Designing intuitive and beautiful interfaces grounded in user research.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200"><div class="si"><i class="fa-solid fa-photo-film"></i></div><h3>Content Creation</h3><p>Visual storytelling and digital content that communicates with clarity.</p></div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300"><div class="si"><i class="fa-solid fa-lightbulb"></i></div><h3>IT Consulting</h3><p>Tech solutions and strategy for small teams and student projects.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ACHIEVEMENTS ============================== -->
+<!-- <section class="section" id="achievements" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow">Recognition</div>
+      <h2>Achievements</h2>
+    </div>
+    <div class="achieve-row">
+      <div class="achieve-badge" data-aos="fade-up"><div class="medal"><i class="fa-solid fa-trophy"></i></div><h4>Hackathon Winner</h4><p>2023 · University</p></div>
+      <div class="achieve-badge" data-aos="fade-up" data-aos-delay="100"><div class="medal"><i class="fa-solid fa-medal"></i></div><h4>Dean's List</h4><p>2023–2024</p></div>
+      <div class="achieve-badge" data-aos="fade-up" data-aos-delay="200"><div class="medal"><i class="fa-solid fa-certificate"></i></div><h4>4 Certifications</h4><p>Cloud · UX · React</p></div>
+      <div class="achieve-badge" data-aos="fade-up" data-aos-delay="300"><div class="medal"><i class="fa-solid fa-star"></i></div><h4>Top Capstone Project</h4><p>2024 Cohort</p></div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ============================== TRUSTED BY ============================== -->
+<section class="trusted">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="color:var(--cream);">Experience</div>
+      <h2>Trusted By</h2>
+      <p>Organizations I've interned or collaborated with.</p>
+    </div>
+    <div class="trusted-row">
+      <div class="trusted-logo" data-aos="fade-up">ROYAL THAI EMBASSY</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TESTIMONIALS ============================== -->
+<!-- <section class="section" id="testimonials" style="background:var(--paper);">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow">Kind Words</div>
+      <h2>Testimonials</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card" data-aos="fade-up">
+        <div class="quote-mark">"</div>
+        <p>One of the most detail-oriented developers I've worked with. Every interaction felt thought through.</p>
+        <div class="testi-person"><div class="testi-avatar">P</div><div><div class="name">Praew S.</div><div class="role">Project Partner</div></div></div>
+      </div>
+      <div class="testi-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="quote-mark">"</div>
+        <p>Delivered our capstone front-end ahead of schedule, and it looked better than anything we'd sketched.</p>
+        <div class="testi-person"><div class="testi-avatar">K</div><div><div class="name">Kittipong R.</div><div class="role">Team Lead, Capstone</div></div></div>
+      </div>
+      <div class="testi-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="quote-mark">"</div>
+        <p>Great eye for design and a calm way of solving problems under deadline pressure.</p>
+        <div class="testi-person"><div class="testi-avatar">A</div><div><div class="name">Aom T.</div><div class="role">Hackathon Mentor</div></div></div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ============================== CONTACT ============================== -->
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info" data-aos="fade-right">
+      <div class="eyebrow">Get In Touch</div>
+      <div class="cta-line">Have a project in mind?<br>Let's talk about it.</div>
+
+      <div class="contact-list">
+        <a href="mailto:luk-leyla@rambler.ru"><i class="fa-solid fa-envelope"></i>luk-leyla@rambler.ru</a>
+        <a href="https://github.com/Leeylaluk"><i class="fa-brands fa-github"></i>github.com/Leeylaluk</a>
+      </div>
+
+      <div class="social-row">
+        <a href="https://github.com/Leeylaluk" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <!-- <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a> -->
+      </div>
+    </div>
+
+    <form class="contact-form" data-aos="fade-left" onsubmit="return handleSubmit(event)">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com">
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required placeholder="Tell me about your project..."></textarea>
+      </div>
+      <p class="form-note" id="formNote"></p>
+      <button type="submit" class="btn btn-solid">Let's Talk <i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer>
+  <p>&copy; 2026</p>
+  <a href="#home" class="to-top">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+</footer>
+
+<!-- AOS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+<script>
+AOS.init({duration:700,once:true,easing:'ease-out-cubic',offset:60});
+
+/* Sticky nav background on scroll */
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll',()=>{
+  header.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+/* Mobile nav toggle */
+const navToggle = document.getElementById('navToggle');
+const navList = document.getElementById('navList');
+navToggle.addEventListener('click',()=>{
+  navList.classList.toggle('open');
+  const icon = navToggle.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-xmark');
+});
+document.querySelectorAll('.nav-link').forEach(l=>{
+  l.addEventListener('click',()=>{
+    navList.classList.remove('open');
+    const icon = navToggle.querySelector('i');
+    icon.classList.add('fa-bars');
+    icon.classList.remove('fa-xmark');
+  });
+});
+
+// /* Certificate lightbox */
+// const lightbox = document.getElementById('lightbox');
+// const lbTitle = document.getElementById('lbTitle');
+// const lbIssuer = document.getElementById('lbIssuer');
+// const lbYear = document.getElementById('lbYear');
+// const lbImage = document.getElementById('lbImage');
+// document.querySelectorAll('.cert-card').forEach(card=>{
+//   card.addEventListener('click',()=>{
+//     lbTitle.textContent = card.dataset.title;
+//     lbIssuer.textContent = card.dataset.issuer;
+//     lbYear.textContent = card.dataset.year;
+//     lbImage.src = card.dataset.image || '';
+//     lbImage.alt = card.dataset.title;
+//     lightbox.classList.add('open');
+//   });
+// });
+// document.getElementById('lightboxClose').addEventListener('click',()=>lightbox.classList.remove('open'));
+// lightbox.addEventListener('click',(e)=>{ if(e.target===lightbox) lightbox.classList.remove('open'); });
+// document.addEventListener('keydown',(e)=>{ if(e.key==='Escape') lightbox.classList.remove('open'); });
+
+/* Contact form (front-end only demo) */
+function handleSubmit(e){
+  e.preventDefault();
+  const note = document.getElementById('formNote');
+  note.textContent = "Thanks — this is a front-end demo, so nothing was actually sent. Connect a backend or service like Formspree to receive messages.";
+  note.style.color = 'var(--wine)';
+  e.target.reset();
+  return false;
+}
+</script>
+</body>
+</html>
